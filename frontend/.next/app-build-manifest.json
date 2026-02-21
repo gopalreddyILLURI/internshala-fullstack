@@ -1,0 +1,9 @@
+{
+  "pages": {
+    "/api/auth/register/route": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/api/auth/register/route.js"
+    ]
+  }
+}
